@@ -14,7 +14,11 @@ v6.15 在试音确认后，将已确认试音的实际音频输出连接到该�
 
 开始前，确认 Lumina 环境提供原生 Question 卡片、图像和视频生成、任务状态查询及 Video Editor。按项目需要在需求中注明时长和画幅，视频默认使用 16:9。
 
-[观看或下载完整示例成片](docs/media/cinema-craft-tutorial/cinema-craft-demo.mp4)（MP4，73.8 MB）。
+### 示例成片
+
+https://github.com/user-attachments/assets/06a44b7c-8bdf-46d1-a612-49cdffe5e2ae
+
+[下载示例成片原文件](docs/media/cinema-craft-tutorial/cinema-craft-demo.mp4)（1080p MP4，73.8 MB）。
 
 ### 1. 导入 Skill
 

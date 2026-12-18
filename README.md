@@ -14,7 +14,11 @@ Version 6.15 connects each approved audition's actual audio output to its charac
 
 Before starting, check that your Lumina environment exposes native Question cards, image and video generation, task status and Video Editor. Choose a duration and aspect ratio if your project requires them. The default video ratio is 16:9.
 
-[Watch or download the finished demo film](docs/media/cinema-craft-tutorial/cinema-craft-demo.mp4) (MP4, 73.8 MB).
+### Demo film
+
+https://github.com/user-attachments/assets/06a44b7c-8bdf-46d1-a612-49cdffe5e2ae
+
+[Download the original film](docs/media/cinema-craft-tutorial/cinema-craft-demo.mp4) (1080p MP4, 73.8 MB).
 
 ### 1. Import the skill
 
